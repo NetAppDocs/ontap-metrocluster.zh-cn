@@ -10588,10 +10588,6 @@
   <block id="4f8a3836e9b2b61340340f61f8a1d944" category="list-text">验证是否已在这两台交换机之间建立了此两个交换机的ISL和端口通道：</block>
   <block id="f1ba48098d6a9078f5a1ba8e0141de5b" category="paragraph"><block ref="d975a431de1e74582bd6e6f677a19ad0" prefix="" category="inline-code"></block></block>
   <block id="61f7733093f25bb223a42607ca2406c1" category="list-text">您可以使用能够提升到root访问权限的用户来安装和管理Tiebreaker软件。</block>
-  <block id="88b4165ca48e72ba667b9778d007aaad" category="inline-link-macro">Red Hat Enterprise Linux 8产品文档</block>
-  <block id="a984325f757f454ac079ec671b9324d6" category="list-text"><block ref="a984325f757f454ac079ec671b9324d6" category="inline-link-macro-rx"></block></block>
-  <block id="ff7401ad1796e3298f03e4bd7f3432f0" category="inline-link-macro">Red Hat Enterprise Linux 9产品文档</block>
-  <block id="9208e559efedea4d185e467a4ad4e657" category="list-text"><block ref="9208e559efedea4d185e467a4ad4e657" category="inline-link-macro-rx"></block></block>
   <block id="c5de0a644266fc0016715f94fa5fe1e3" category="list-text">多因素身份验证(MultiFactor Authentication、MFA)要求管理员使用多个用户名和密码来识别自己、从而增强了组织的安全性。用户名和密码虽然重要、但容易受到暴力攻击、并可能被第三方窃取。</block>
   <block id="6de657c388054d5bb983a1d1351b1f89" category="list-text">Red Hat Enterprise Linux 8提供了MFA、它要求用户提供多条信息、以便成功向帐户或Linux主机进行身份验证。追加信息 可能是通过SMS或Google Authenticator、Twilio Authy或FreeOTP等应用程序的凭据一次性发送到您的手机的密码。</block>
   <block id="37c5a21bd601c49050ac3301b684599c" category="list-text">Cisco 9338C－拧动交换机具有两种不同的交换机存储类型，这些存储类型在RC框架 中命名不同。使用下表确定适用于您的配置的正确Cisco 9334c-打 保证存储类型：</block>
@@ -10934,7 +10930,6 @@
   <block id="5f4eaac69c780a3f8ab154192e4a1a26" category="paragraph">启动节点。</block>
   <block id="2900f8420dafccee0a2692e48506c6cb" category="open-title">如果节点位于加载程序提示符处：</block>
   <block id="796bd1c27d5eea106367802d9fd5bd0e" category="paragraph">运行命令：<block ref="ce54ef17bebf280339d340bd40dff593" prefix=" " category="inline-code"></block></block>
-  <block id="4129cca17421055c633ccbc72f65d61f" category="list-text">节点启动完成后、验证根聚合是否已镜像。</block>
   <block id="9abd59a18f57d6cb4282adb209f8b563" category="list-text">您有两个连接到SAS磁盘架堆栈的光纤桥接7600N。</block>
   <block id="fc35f0bbf60965f7ec34001ad687a3f3" category="list-text">您有一个连接到SAS磁盘架堆栈的光纤桥接器7500N网桥和一个光纤桥7600N网桥。</block>
   <block id="3ed94c5d90da7ee057d27e4a111e2d56" category="list-text">关闭ATto网桥并拔下连接到此网桥的电源线。</block>
@@ -12918,7 +12913,6 @@
   <block id="eb10fb6e54a620d06a2f18c1a660ffe4" category="paragraph"><block ref="10736eb62e72d120f2dcaa0fe0b7666f" prefix="" category="inline-code"></block></block>
   <block id="b78dcdf12c052d8955dc51b3b3b7b105" category="list-text">通过重新创建镜像来重新建立镜像关系：</block>
   <block id="e6534782a81c039714b69e68abd6dd24" category="open-title">如果丛处于脱机状态：</block>
-  <block id="5bf31f2147933b41528417b67db14d59" category="paragraph">在线丛：</block>
   <block id="db0df63b9e668f95fb18ff3a3c311c03" category="paragraph"><block ref="abdcc012bb91335575fa83e50f5bd9f2" prefix="" category="inline-code"></block></block>
   <block id="173d04d1482af7bc613216daa9c54d3b" category="open-title">如果两个丛都存在：</block>
   <block id="0cb322072bf2ca0a4a593635bde1f36d" category="paragraph">此过程显示在交换机上配置 SNMPv3 的通用步骤。列出的某些交换机固件版本可能不受 MetroCluster IP 配置支持。</block>
@@ -14608,4 +14602,9 @@
   <block id="d767cb0daa2b9f99d4df03c9aab82dcf" category="inline-link-macro">在 MetroCluster FC 配置中配置 SNMPv3</block>
   <block id="03566696538cfda6a95b84d024de7471" category="list-text"><block ref="03566696538cfda6a95b84d024de7471" category="inline-link-macro-rx"></block></block>
   <block id="b764b19381cd7173232f5f43720ae5ab" category="paragraph"><block ref="b764b19381cd7173232f5f43720ae5ab" category="inline-link-rx"></block></block>
+  <block id="0fd554e2bd5c77028a0e4b9cf23cb355" category="list-text">节点引导完成后，验证根和数据聚合是否已镜像。</block>
+  <block id="deeb3685d767fe055d8e7a311a05a358" category="list-text">从灾难站点检查根聚合丛：</block>
+  <block id="d32d5b0eb401273883444ec479100a71" category="paragraph">如果根聚合丛处于脱机状态，请从灾难站点将其联机：</block>
+  <block id="f85fb61bc25eb6f45e4c0694af0df745" category="list-text">从正常运行的站点，将所有离线的丛联机：</block>
+  <block id="b909d0d71a62c66cc30531dbb7405c49" category="admonition">请勿将 Cluster_B 根聚合（aggr0）的丛移至离线状态。</block>
 </blocks>
